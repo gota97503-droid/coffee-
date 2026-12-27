@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كافي الراكوبة | قهوة سودانية</title>
+  <meta name="description" content="كافي الراكوبة: جبنة سودانية وشاي ولقيمات في ضل الراكوبة.">
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+:root{--coffee:#2a160c;--straw:#d8ac55;--nile:#0f4c4a;--sand:#efe0bd;--karkade:#8e1b3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tajawal,Tahoma,sans-serif;background:var(--sand);color:var(--coffee);line-height:1.8;padding-bottom:80px}
+h1,h2,.logo{font-family:'Reem Kufi',Tahoma,sans-serif;line-height:1.4}
+a{color:inherit;text-decoration:none}
+nav{display:flex;gap:20px;align-items:center;padding:12px 20px;background:var(--coffee);color:var(--sand)}
+.logo{margin-inline-end:auto;font-size:1.35rem;color:var(--straw)}
+header{background:var(--nile);color:var(--sand)}
+.roof{height:54px;background:repeating-linear-gradient(97deg,#d8ac55 0 4px,#a87a2c 4px 7px,#e8c67c 7px 9px,#6e4a1c 9px 11px);
+  clip-path:polygon(0 0,100% 0,100% 70%,95% 100%,89% 68%,82% 95%,74% 65%,66% 100%,58% 72%,50% 92%,41% 66%,33% 100%,25% 70%,17% 94%,9% 66%,0 90%)}
+.hero{max-width:640px;margin:auto;padding:36px 24px 0;text-align:center;border-inline:10px solid #5a3517}
+.hero h1{font-size:clamp(1.9rem,7vw,3rem);margin-bottom:12px}
+.jebena{display:block;width:130px;margin:30px auto 0}
+.btn{display:inline-block;margin-top:18px;padding:11px 28px;background:var(--straw);color:var(--coffee);font-weight:700;border-radius:4px 16px}
+section{max-width:640px;margin:auto;padding:48px 22px}
+h2{font-size:1.8rem;margin-bottom:6px}
+.tabs{display:flex;gap:8px;margin:18px 0}
+button{font:inherit;cursor:pointer;border:2px solid var(--coffee);background:none;color:inherit;padding:4px 16px;border-radius:4px}
+.tabs .on{background:var(--coffee);color:var(--sand)}
+#list{list-style:none}
+#list li{display:flex;align-items:center;gap:10px;padding:13px 0;border-bottom:2px dotted #9c7a45}
+#list b{margin-inline-end:auto}
+#list button{width:38px;height:38px;padding:0;border-radius:50%;font-size:1.3rem}
+.story{max-width:none;background:var(--karkade);color:var(--sand);text-align:center}
+.story p{max-width:520px;margin:auto}
+#visit{text-align:center}
+#cart{position:fixed;bottom:0;inset-inline:0;display:flex;gap:12px;align-items:center;padding:12px 16px;background:var(--coffee);color:var(--sand)}
+#cart[hidden]{display:none}
+#total{margin-inline-end:auto}
+#order{background:var(--straw);color:var(--coffee);padding:6px 16px;border-radius:4px;font-weight:700}
+footer{text-align:center;padding:24px;background:var(--nile);color:var(--sand)}
+:focus-visible{outline:3px solid var(--straw);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* تنسيق هادي */
+:root{--coffee:#3d2c22;--straw:#d9bc84;--nile:#4f6b62;--sand:#f1eee6;--karkade:#7d4a52}
+section{opacity:0;transform:translateY(24px);transition:.8s}
+section.show{opacity:1;transform:none}
+.hero{border:0;padding-top:20px}
+.slides{position:relative;height:270px;overflow:hidden;border-radius:140px 140px 12px 12px;background:var(--coffee);margin-bottom:20px}
+.slides img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1);transition:opacity 1.5s,transform 6s}
+.slides img.on{opacity:1;transform:scale(1.12)}
+.steam{height:34px;display:flex;justify-content:center;gap:14px}
+.steam i{width:4px;height:28px;border-radius:4px;background:var(--sand);opacity:0;animation:steam 3s infinite}
+.steam i:nth-child(2){animation-delay:1s}
+.steam i:nth-child(3){animation-delay:2s}
+@keyframes steam{0%{transform:translateY(10px);opacity:0}50%{opacity:.5}100%{transform:translateY(-12px) skewX(14deg);opacity:0}}
+article{background:#fff;padding:18px;margin-top:16px;border-inline-start:6px solid var(--nile);border-radius:6px}
+article time{color:var(--karkade);font-weight:700}
+article a{font-weight:700;text-decoration:underline;cursor:pointer}
+header .btn{animation:pulse 2.5s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.credit{font-size:.8rem;margin-top:8px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="#top">كافي الراكوبة</a>
+    <a href="#menu">المنيو</a>
+    <a href="#events">الفعاليات</a>
+    <a href="#visit">مكانا</a>
+  </nav>
+
+  <header id="top">
+    <div class="roof"></div>
+    <div class="hero">
+      <div class="slides">
+        <img class="on" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jebena_Ethiopian_coffee_pot.jpg?width=900" alt="جبنة قهوة">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Roasted_coffee_beans_in_white_bowl.png?width=900" alt="بن محمص">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/A_small_cup_of_coffee.JPG?width=900" alt="فنجان قهوة">
+      </div>
+      <div class="steam"><i></i><i></i><i></i></div>
+      <h1>اتفضل، الضل بارد والجبنة على النار</h1>
+      <p>قهوة وونسة وأمسيات حلوة تحت الراكوبة.</p>
+      <a class="btn" href="#events">شوف الفعاليات</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>المنيو</h2>
+      <p>اضغط على + عشان تضيف لي طلبك.</p>
+      <div class="tabs">
+        <button class="on" data-cat="hot">سخن</button>
+        <button data-cat="cold">بارد</button>
+        <button data-cat="food">مع القهوة</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+
+    <section id="events">
+      <h2>فعاليات الأسبوع</h2>
+      <p>اختار ليلتك واحجز مكانك.</p>
+      <article data-ev="ليلة الشعر"><time>الإثنين، 7 مساء</time><h3>ليلة الشعر والحكاوي</h3><p>المايك مفتوح لأي زول عنده قصيدة أو حكاية.</p><a target="_blank" rel="noopener">احجز مكانك</a></article>
+      <article data-ev="ليلة الضمنة"><time>الأربعاء، 6 مساء</time><h3>دوري الضمنة</h3><p>جيب شريكك، والفايز قهوته علينا.</p><a target="_blank" rel="noopener">احجز مكانك</a></article>
+      <article data-ev="ليلة الطرب"><time>الخميس، 8 مساء</time><h3>ليلة طرب</h3><p>عود وغنا سوداني أصيل مع الجبنة.</p><a target="_blank" rel="noopener">احجز مكانك</a></article>
+    </section>
+
+    <section class="story">
+      <h2>ليه الراكوبة؟</h2>
+      <p>الراكوبة هي المكان البتتلم فيه الناس. ضل قش، وبنبر، وونسة ما عندها زمن. دايرين كل زول يجي عندنا يحس إنه في حوش أهله.</p>
+    </section>
+
+    <section id="visit">
+      <h2>تعال زورنا</h2>
+      <p id="address"></p>
+      <p id="hours"></p>
+      <a class="btn" id="wa" target="_blank" rel="noopener">راسلنا في واتساب</a>
+    </section>
+  </main>
+
+  <div id="cart" hidden>
+    <span id="total"></span>
+    <button id="clear">امسح</button>
+    <a id="order" target="_blank" rel="noopener">أرسل الطلب</a>
+  </div>
+
+  <footer>كافي الراكوبة، ونستنا حلوة
+    <div class="credit">الصور من Wikimedia Commons:
+      <a href="https://commons.wikimedia.org/wiki/File:Jebena_Ethiopian_coffee_pot.jpg">الجبنة</a>،
+      <a href="https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_in_white_bowl.png">البن</a>،
+      <a href="https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG">الفنجان (Julius Schorzman, CC BY-SA 2.0)</a>
+    </div>
+  </footer>
+  <script>
+// غيّر المعلومات دي بمعلومات محلك
+const SHOP = {
+  phone: "249907836426",            // رقم الواتساب بدون +
+  address: "تشرفونا بموقعنا المتواضع في شارع الوادي",
+  hours: "يوميا من 7 الصباح لي 11 بالليل",
+  currency: "جنيه"
+};
+
+// الأسعار دي مثال بس، عدّلها
+const MENU = {
+  hot:  [["جبنة بالزنجبيل", 2000], ["قهوة بالهبهان", 2200], ["شاي بالنعناع", 1000], ["شاي لبن مقنن", 1800]],
+  cold: [["كركدي", 1500], ["تبلدي", 2000], ["عرديب", 1500]],
+  food: [["لقيمات", 1500], ["زلابية", 1500], ["بلح", 1000]]
+};
+
+const $ = id => document.getElementById(id);
+const cart = {};
+
+function showMenu(cat) {
+  $("list").innerHTML = "";
+  MENU[cat].forEach(([name, price]) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<b>${name}</b><span>${price} ${SHOP.currency}</span><button aria-label="أضف ${name}">+</button>`;
+    li.querySelector("button").onclick = () => {
+      cart[name] = cart[name] || { qty: 0, price };
+      cart[name].qty++;
+      updateCart();
+    };
+    $("list").appendChild(li);
+  });
+}
+
+const waLink = text => `https://wa.me/${SHOP.phone}?text=${encodeURIComponent(text)}`;
+
+function updateCart() {
+  const items = Object.entries(cart);
+  const count = items.reduce((s, [, i]) => s + i.qty, 0);
+  const sum = items.reduce((s, [, i]) => s + i.qty * i.price, 0);
+  $("cart").hidden = count === 0;
+  $("total").textContent = `${count} طلب، ${sum} ${SHOP.currency}`;
+  const lines = items.map(([n, i]) => `${n} × ${i.qty}`).join("\n");
+  $("order").href = waLink(`سلام، داير أطلب:\n${lines}\nالمجموع: ${sum} ${SHOP.currency}`);
+}
+
+document.querySelectorAll(".tabs button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelector(".tabs .on").classList.remove("on");
+    btn.classList.add("on");
+    showMenu(btn.dataset.cat);
+  };
+});
+
+$("clear").onclick = () => {
+  Object.keys(cart).forEach(k => delete cart[k]);
+  updateCart();
+};
+
+$("address").textContent = SHOP.address;
+$("hours").textContent = SHOP.hours;
+$("wa").href = waLink("سلام، عندي سؤال لي كافي الراكوبة");
+showMenu("hot");
+
+// حجز الفعاليات
+document.querySelectorAll("article").forEach(a => {
+  a.querySelector("a").href = waLink("سلام، داير أحجز في " + a.dataset.ev);
+});
+
+// تقليب الصور
+const slides = document.querySelectorAll(".slides img");
+let n = 0;
+setInterval(() => {
+  slides[n].classList.remove("on");
+  n = (n + 1) % slides.length;
+  slides[n].classList.add("on");
+}, 4500);
+
+// ظهور الأقسام مع النزول
+const seen = new IntersectionObserver(list => list.forEach(e => {
+  if (e.isIntersecting) e.target.classList.add("show");
+}));
+document.querySelectorAll("section").forEach(s => seen.observe(s));
+</script>
+</body>
+</html>
